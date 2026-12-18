@@ -28,10 +28,10 @@ export default defineConfig({
       fallbacks: ['sans-serif'],
     },
   ],
-  base: import.meta.env.DEV ? undefined : '/repo-239/',
+  base: import.meta.env.DEV ? undefined : '/repo-311/',
   site: import.meta.env.DEV
     ? 'http://127.0.0.1:4321/'
-    : 'https://mysupercoolprojects.github.io/repo-239/',
+    : 'https://mysupercoolprojects.github.io/repo-311/',
 
   integrations: [react()],
 });
